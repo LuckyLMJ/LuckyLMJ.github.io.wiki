@@ -1,2 +1,1 @@
-This is the Byte Clicker wiki.
-Nothing much here yet
+Nothing's here, sorry
